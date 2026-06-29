@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+outputs/checkpoints/
+outputs/model/
+*.pyc
+.DS_Store
+*.safetensors
+*.bin
+data/dataset_backup_pre_3label.csv

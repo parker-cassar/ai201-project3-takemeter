@@ -1,0 +1,164 @@
+{
+  "finetuned": {
+    "accuracy": 0.7419354838709677,
+    "macro_f1": 0.5491698595146871,
+    "classification_report": {
+      "build_log": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "advice": {
+        "precision": 0.6470588235294118,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.7586206896551724,
+        "support": 12.0
+      },
+      "showcase": {
+        "precision": 0.8571428571428571,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.8888888888888888,
+        "support": 13.0
+      },
+      "accuracy": 0.7419354838709677,
+      "macro avg": {
+        "precision": 0.5014005602240896,
+        "recall": 0.6132478632478633,
+        "f1-score": 0.5491698595146871,
+        "support": 31.0
+      },
+      "weighted avg": {
+        "precision": 0.6099213879100027,
+        "recall": 0.7419354838709677,
+        "f1-score": 0.6664194784328265,
+        "support": 31.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        11,
+        1
+      ],
+      [
+        0,
+        1,
+        12
+      ]
+    ],
+    "labels": [
+      "build_log",
+      "advice",
+      "showcase"
+    ],
+    "sample_classifications": [
+      {
+        "text": "What the fuck that's insane \ud83e\udd23\ud83e\udd23\n\nPretty good tho i kinda like it \ud83e\udd2d",
+        "true_label": "showcase",
+        "predicted_label": "showcase",
+        "confidence": 0.535,
+        "correct": true
+      },
+      {
+        "text": "I don't own an Itasha, yet, but if i can give my 2 cents:\n\nFirst i decided what color i want my car to be and more or less how it should look. Then i chose a character that fits the color scheme and s",
+        "true_label": "advice",
+        "predicted_label": "advice",
+        "confidence": 0.546,
+        "correct": true
+      },
+      {
+        "text": "How much did it cost to print and install your wrap? Looks great",
+        "true_label": "advice",
+        "predicted_label": "showcase",
+        "confidence": 0.48,
+        "correct": false
+      },
+      {
+        "text": "Oh shit a fellow Edgerunners enjoyer. Since ur going the Itasha route just stand out and own it by doing the Pink.\n\nhttps://preview.redd.it/rphnpumlgqwe1.jpeg?width=1242&amp;format=pjpg&amp;auto=webp&",
+        "true_label": "advice",
+        "predicted_label": "advice",
+        "confidence": 0.454,
+        "correct": true
+      },
+      {
+        "text": "Fanart\n\nSo I\u2019m trying to do a itasha wrap next year. For the character I want to do, I found a piece of fanart online that I like and I was planning on getting permission from the artist. However I fo",
+        "true_label": "advice",
+        "predicted_label": "advice",
+        "confidence": 0.563,
+        "correct": true
+      }
+    ],
+    "wrong_predictions": [
+      {
+        "text": "How much did it cost to print and install your wrap? Looks great",
+        "true_label": "advice",
+        "predicted_label": "showcase",
+        "confidence": 0.48
+      },
+      {
+        "text": "New livery, who this?\n\nMaybe this is buyers remorse but I really should do the whole car instead of the sides. But I am more than happy with how it turned out",
+        "true_label": "build_log",
+        "predicted_label": "showcase",
+        "confidence": 0.431
+      },
+      {
+        "text": "My truck is big. Lots of area, so it was on the more expensive side. Im located in Ohio, and I went through Xpress Skins out of Houston Texas for the design and print. Totally for design and print was 4.8k, and \u2153 of that(1.5k) was tied up on character design. They quoted me 300 per character. 4 girls and the MC on the hood. The whole design process took about 9 months. Half to start and the rest to print and ship, so you can budget something like this easily if you want it. I had one piece that arrived with damage, and they reprinted and shipped me a replacement piece for free. Install was 1.8k, but again, my truck is big, so im sure it would be cheaper for a smaller car. My guy had my truck for 2 full days to install it and did a bang-up job. Xpress Skins was surprised because they said it should take a week, but he put in 12+ hour days and did an amazing job. \n\nI'd highly recommend Xpress Skins. You can request a quote once you get an idea on what you want to have done, and the estimate is free. It is a time consuming process so keep that in mind.",
+        "true_label": "build_log",
+        "predicted_label": "advice",
+        "confidence": 0.53
+      },
+      {
+        "text": "Thank you! You are in Florida and that actually might be a fun drive. Tell my husband we are going on vacation in Florida and drop off his car lol.\u00a0\n\nI won\u2019t disregard your opinion! I totally understand it is his car and this is a big deal. I do know what theme he wants big Demon Slayer fan and that is what is on his car right now. I have been getting his input slowly and trying to come up with some ideas!",
+        "true_label": "showcase",
+        "predicted_label": "advice",
+        "confidence": 0.485
+      },
+      {
+        "text": "4.3k design and print. 1.8k install",
+        "true_label": "build_log",
+        "predicted_label": "advice",
+        "confidence": 0.4
+      },
+      {
+        "text": "Which is better to put on a car, Vector vs PNG file?\n\nHi guys! I'm still learning about the process on how to get an itasha and I'm not sure if anyone asked this before but, what is better to use on a car Vector or PNG?\n\nAny help would be appreciated! \ud83d\ude4f",
+        "true_label": "build_log",
+        "predicted_label": "advice",
+        "confidence": 0.473
+      },
+      {
+        "text": "No problem, for my first itasha took me literally months of thinking what color I want for the background, which outfit should I pick for the character, which designer I wanted to get. I wanted the itasha to represent my love for that certain anime.\n\nAlso friendly tip, PLACEMENT is very important to consider, you need to consider where you put the character on the car.",
+        "true_label": "build_log",
+        "predicted_label": "advice",
+        "confidence": 0.538
+      },
+      {
+        "text": "Xpress Skins Honest Review\n\nDisclaimer: I'm not trying to spread hate just here to share my personal experience and definitely others as well.  \n\nLast year when I finally decided to get my car side wrapped, I wanted to do a race queen version of Tifa and the only way I can describe the experience was super rushed despite taking half a year and terrible communication using back to back emails. When I first started the project, I was under the assumption id at least be able to select an artist or choose a style.  Ed from xpress chose for me.  I wasnt really satisfied with the style they chose but you know, I already paid half the deposit to do it so I thought I can make changes later.  After they made changes, the art didnt flow.  It looked like they used AI since they were rushed.  I reached out to an insider ex artist abstract.nine and they informed me it's rushed because they have thousands of commissions.  So after waiting 6 months and paying almost 2k, I got my wrap half assed since xpress skins wanted to be greedy and make quick money.  \n\nTLDR: dont go to xpress skins until they get their shit together and take their time since itashas TAKE TIME.  I also decided to get my hood done by abstract.nine cause they were fast, professional, did what I requested, and communicated well.",
+        "true_label": "build_log",
+        "predicted_label": "advice",
+        "confidence": 0.538
+      }
+    ],
+    "model": "distilbert-base-uncased (fine-tuned)"
+  },
+  "baseline": null,
+  "comparison": {
+    "finetuned_accuracy": 0.7419354838709677,
+    "baseline_accuracy": null,
+    "finetuned_macro_f1": 0.5491698595146871,
+    "baseline_macro_f1": null
+  },
+  "hyperparameters": {
+    "base_model": "distilbert-base-uncased",
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_length": 128,
+    "key_decision": "5 epochs with load_best_model_at_end on validation macro-F1 (default 3 epochs risks underfitting on 200-example subjective task)"
+  }
+}
